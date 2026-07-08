@@ -189,7 +189,6 @@ export default function Login() {
 
         <div style={{ marginTop: '16px', padding: '12px', background: 'rgba(255,255,255,0.05)', borderRadius: '12px' }}>
           <p style={{ color: 'rgba(255,255,255,0.25)', fontSize: '11px', textAlign: 'center' }}>
-            Demo: admin@webgis.com / Admin123456
           </p>
         </div>
       </div>
